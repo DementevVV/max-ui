@@ -15,11 +15,8 @@
   overflow-y: auto;
   overscroll-behavior: contain;
   background-color: var(--background-card);
-  border-radius: var(--size-border-radius-semantic-border-radius-paper);
   box-shadow: var(--MaxUi-ContextMenu_box-shadow);
   color: var(--text-primary);
   font-family: var(--family-base);
-  border-radius: var(--Technical-Menu-Context-Radius, 32px);
-  background: Background/Primary;
-
+  border-radius: 32px;
 }

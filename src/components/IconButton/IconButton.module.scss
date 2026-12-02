@@ -204,8 +204,6 @@
 
 // [Parts] Ripple
 .IconButton__ripple {
-  --Ripple__backgroundColor: var(--iconbutton__backgroundColor_active);
-
   position: absolute;
   inset: 0;
 }
