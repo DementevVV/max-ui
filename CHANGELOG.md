@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.3.1](https://github.com/DementevVV/max-ui/compare/v0.3.0...v0.3.1) (2026-12-02)
+
+### 🐛 Исправления
+
+* **BottomSheet:** make the drag handle visible in dark theme ([7164241](https://github.com/DementevVV/max-ui/commit/71642414268debde7ffd309eacd931652b5bda76))
+* **Input, Textarea, SearchInput, CellInput:** use tertiary color for placeholders ([0579f86](https://github.com/DementevVV/max-ui/commit/0579f8694b9c76c378a585bdeb9aff0faae549ab))
+
+### 📚 Документация
+
+* **changelog:** expand 0.3.0 release notes ([11b9505](https://github.com/DementevVV/max-ui/commit/11b9505018f0222d2c4f11438bef3198d0f653be))
+
+### 💎 Стили
+
+* **ContextMenu, IconButton:** remove invalid and unused CSS declarations ([5863748](https://github.com/DementevVV/max-ui/commit/58637487f732fc19988a31959a8c1b5e8dcebc1c))
+
 ## [0.3.0](https://github.com/DementevVV/max-ui/compare/v0.2.0...v0.3.0) (2026-11-03)
 
 ### ✨ Новые возможности
