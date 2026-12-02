@@ -69,7 +69,7 @@
   }
 }
 .Input__input::placeholder {
-  color: var(--text-secondary);
+  color: var(--text-tertiary);
 
   .Input_disabled & {
     color: var(--states-text-disabled-primary);
